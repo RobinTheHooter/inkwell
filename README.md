@@ -2,7 +2,8 @@
 
 Built for the Ajaia Full Stack Product Engineer assignment. A lightweight collaborative document editor: create, format, import, and share documents.
 
-- **Live app:** `<YOUR RENDER URL>`
+- **Live app:** https://inkwell-vge7.onrender.com
+- **Source:** https://github.com/RobinTheHooter/inkwell
 - **Design:** an "ink & paper" look with Fraunces (headings) and Inter (UI) from Google Fonts, and lucide icons.
 - **Stack:** FastAPI + SQLAlchemy + SQLite (backend), React + TypeScript + Tiptap (frontend), deployed as a single Render web service.
 

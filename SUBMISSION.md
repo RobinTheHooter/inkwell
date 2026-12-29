@@ -2,9 +2,9 @@
 
 | Item | Location |
 |---|---|
-| Live product URL | `<YOUR RENDER URL>` (free tier: first load after idle takes about 30–60 s) |
+| Live product URL | https://inkwell-vge7.onrender.com (free tier: first load after idle takes about 30–60 s) |
 | Walkthrough video | [VIDEO_URL.txt](VIDEO_URL.txt) |
-| Source code | `backend/` (FastAPI), `frontend/` (React + Tiptap) |
+| Source code | `backend/` (FastAPI), `frontend/` (React + Tiptap) · also at https://github.com/RobinTheHooter/inkwell |
 | Setup & run instructions | [README.md](README.md) |
 | Architecture note | [ARCHITECTURE.md](ARCHITECTURE.md) |
 | AI workflow note | [AI_WORKFLOW.md](AI_WORKFLOW.md) |

@@ -24,6 +24,10 @@
 - Replaced deprecated APIs flagged in test warnings (`HTTP_413_CONTENT_TOO_LARGE`, `httpx2`).
 - *(Add your own: anything you rewrote, restyled, or decided differently after reviewing.)*
 
+## Walkthrough video
+
+The walkthrough is a **captioned screen recording made by an automated Playwright script** ([scripts/record_walkthrough.py](scripts/record_walkthrough.py)). It starts the app on a throwaway database, drives Chrome through each flow as the three demo users, and overlays captions and summary slides. I chose captions over voice-over. *(If you add your own voice-over, say so here.)*
+
 ## How I verified correctness and quality
 
 - **Automated:** 15 pytest API tests on a throwaway SQLite DB, focused on the parts where bugs are costly: the permission matrix, revocation, sanitization, conflict rejection, import edge cases (empty, wrong type, fake .docx, >2 MB).

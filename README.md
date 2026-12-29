@@ -79,6 +79,14 @@ There are 15 API tests covering auth, create/rename/edit/reopen with formatting 
 
 The free tier has an **ephemeral disk**. The SQLite database resets to the seed data on every redeploy or restart, and the service sleeps after 15 minutes idle, so the first request takes about 30–60 s. That's fine for a review demo. For durable data, set `DATABASE_URL` to a Postgres URL (add `psycopg[binary]` to requirements) or attach a Render disk and point `DATABASE_URL` at it.
 
+## Walkthrough video
+
+`scripts/record_walkthrough.py` re-records the captioned walkthrough. It needs `pip install playwright imageio-ffmpeg`, `python -m playwright install ffmpeg`, Chrome, and a built frontend:
+
+```bash
+python scripts/record_walkthrough.py --out ../walkthrough
+```
+
 ## Configuration
 
 | Variable | Default | Purpose |
